@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scholarship Registration Form</title>
+</head>
+<body>
+
+<h2>Scholarship Registration Form</h2>
+
+<form>
+
+    <!-- Personal Details -->
+    <fieldset>
+        <legend>Personal Details</legend>
+
+        Name:
+        <input type="text" name="name"><br><br>
+
+        Email:
+        <input type="email" name="email"><br><br>
+
+        Mobile Number:
+        <input type="tel" name="mobile"><br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+    </fieldset>
+
+    <br>
+
+    <!-- Academic Details -->
+    <fieldset>
+        <legend>Academic Details</legend>
+
+        Qualification:
+        <select name="qualification">
+            <option value="">--Select--</option>
+            <option>12th Pass</option>
+            <option>Graduate</option>
+            <option>Post Graduate</option>
+        </select>
+        <br><br>
+
+        Percentage:
+        <input type="text" name="percentage">
+    </fieldset>
+
+    <br>
+
+    <!-- Scholarship Preferences -->
+    <fieldset>
+        <legend>Scholarship Details</legend>
+
+        Scholarship Type:
+        <input type="radio" name="type" value="merit"> Merit-based
+        <input type="radio" name="type" value="need"> Need-based
+        <br><br>
+
+        Areas of Interest:
+        <input type="checkbox" name="interest" value="engineering"> Engineering
+        <input type="checkbox" name="interest" value="medical"> Medical
+        <input type="checkbox" name="interest" value="management"> Management
+        <input type="checkbox" name="interest" value="arts"> Arts
+    </fieldset>
+
+    <br>
+
+    <!-- Declaration -->
+    <fieldset>
+        <legend>Declaration</legend>
+        <input type="checkbox" required> I declare that the information provided is true.
+    </fieldset>
+
+    <br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
